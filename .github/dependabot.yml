@@ -1,0 +1,17 @@
+version: 2
+updates:
+  # Actions are pinned to commit SHAs (the org requires it); this moves the pins and their version comments.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "06:00"
+      timezone: "Europe/Oslo"
+    open-pull-requests-limit: 5
+    cooldown:
+      default-days: 7
+    groups:
+      weekly:
+        patterns:
+          - "*"
